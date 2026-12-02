@@ -5,7 +5,7 @@ embed-resources: true
 
 ## Présentation
 
-Court paragraphe de présentation académique ou professionnelle.
+Passionnée par les sciences et plus précisement les mathématiques, j’ai eu la chance de poursuivre mes études supérieures à l’Université Laval. Avant cela, j’ai fréquenté un lycée français où j’ai obtenu un baccalauréat avec mention avec spécialités mathématiques , physique-chimie et sciences de la vie et de la terre. Ce parcours m’a permis d’acquérir des compétences informatiques plus avancées notamment en programmation avec les langages R, C++, SQL, Python, HTML, etc. J’ai également de bonnes connaissances en bases de données.
 
 ## Intérêts
 
