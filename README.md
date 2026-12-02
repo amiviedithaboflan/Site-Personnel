@@ -6,17 +6,17 @@ Gabarit à personnaliser pour STT-4230 / STT-6230. Les rubriques sont des indica
 
 Décompressez le ZIP dans un nouveau dossier, ouvrez site-personnel.Rproj dans RStudio et lancez dans le terminal :
 
-```bash
+``` bash
 quarto render
 ```
 
 Ouvrez docs/index.html. Pour voir le site pendant les modifications, vous pouvez utiliser :
 
-```bash
+``` bash
 quarto preview
 ```
 
-Le rendu ne publie rien. Gardez _quarto.yml et les sources à la racine. docs/ ne contient que les sorties générées; ne placez pas de fichiers uniques dans ce dossier.
+Le rendu ne publie rien. Gardez \_quarto.yml et les sources à la racine. docs/ ne contient que les sorties générées; ne placez pas de fichiers uniques dans ce dossier.
 
 ## Personnaliser
 
@@ -24,11 +24,11 @@ Complétez index.qmd, parcours.qmd, realisations.qmd et declaration-ia.qmd. Remp
 
 ## Publier quand votre contenu est prêt
 
-1. Créez un dépôt GitHub distinct pour ce site. Utilisez son adresse SSH pour le cloner ou l'associer à ce dossier.
-2. Rendez le site avec quarto render et vérifiez docs/index.html.
-3. Faites un commit des sources, de .nojekyll et de docs/, puis un push.
-4. Dans Settings > Pages : Source = Deploy from a branch; branche principale, dossier /docs; Save.
-5. Attendez le déploiement puis ouvrez l'adresse publique et testez chaque page.
+1.  Créez un dépôt GitHub distinct pour ce site. Utilisez son adresse SSH pour le cloner ou l'associer à ce dossier.
+2.  Rendez le site avec quarto render et vérifiez docs/index.html.
+3.  Faites un commit des sources, de .nojekyll et de docs/, puis un push.
+4.  Dans Settings \> Pages : Source = Deploy from a branch; branche principale, dossier /docs; Save.
+5.  Attendez le déploiement puis ouvrez l'adresse publique et testez chaque page.
 
 Quarto copie le fichier .nojekyll dans docs/ lors du rendu. Avec cette méthode, docs/ doit être inclus dans Git.
 

@@ -1,5 +1,5 @@
 ---
-title: "Prénom Nom"
+title: "Amivi Germaine Édith Aboflan"
 embed-resources: true
 ---
 
@@ -15,6 +15,6 @@ Court paragraphe de présentation académique ou professionnelle.
 
 ## Liens
 
-- GitHub: <https://github.com/identifiant>
+- GitHub: <https://github.com/amiviedithaboflan>
 - Site publié: <https://identifiant.github.io/nom-du-depot/>
 - Portfolio public ou trace publique, si autorisé: <lien>
