@@ -63,30 +63,23 @@
     "text": "Justification technique courte\nExpliquer un choix technique important: structure du dépôt, validation, dépendances, rendu Quarto, visualisation, fonction, test ou publication GitHub Pages.\nLe site personnel est configuré avec Quarto pour générer directement les fichiers compilés dans le dossier docs/ à la racine du dépôt, qui sert ensuite de source de déploiement sur GitHub Pages. Ce choix élimine toute manipulation manuelle de fichiers HTML et assure une mise à jour reproductible du site à chaque quarto render suivi d’un git push, tout en gardant les fichiers sources .qmd séparés du contenu publié."
   },
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Amivi Germaine Édith Aboflan",
-    "section": "",
-    "text": "Passionnée par les sciences et plus précisement les mathématiques, j’ai eu la chance de poursuivre mes études supérieures à l’Université Laval. Avant cela, j’ai fréquenté un lycée français où j’ai obtenu un baccalauréat avec mention avec spécialités mathématiques , physique-chimie et sciences de la vie et de la terre. Ce parcours m’a permis d’acquérir des compétences informatiques plus avancées notamment en programmation avec les langages R, C++, SQL, Python, HTML, etc. J’ai également de bonnes connaissances en bases de données."
-  },
-  {
     "objectID": "index.html#présentation",
     "href": "index.html#présentation",
-    "title": "Amivi Germaine Édith Aboflan",
-    "section": "",
-    "text": "Passionnée par les sciences et plus précisement les mathématiques, j’ai eu la chance de poursuivre mes études supérieures à l’Université Laval. Avant cela, j’ai fréquenté un lycée français où j’ai obtenu un baccalauréat avec mention avec spécialités mathématiques , physique-chimie et sciences de la vie et de la terre. Ce parcours m’a permis d’acquérir des compétences informatiques plus avancées notamment en programmation avec les langages R, C++, SQL, Python, HTML, etc. J’ai également de bonnes connaissances en bases de données."
+    "title": "Edith Aboflan",
+    "section": "Présentation",
+    "text": "Présentation\nPassionnée par les sciences et plus précisement les mathématiques, j’ai eu la chance de poursuivre mes études supérieures à l’Université Laval. Avant cela, j’ai fréquenté un lycée français où j’ai obtenu un baccalauréat avec mention avec spécialités mathématiques , physique-chimie et sciences de la vie et de la terre. Ce parcours m’a permis d’acquérir des compétences informatiques plus avancées notamment en programmation avec les langages R, C++, SQL, Python, HTML, etc. J’ai également de bonnes connaissances en bases de données."
   },
   {
     "objectID": "index.html#intérêts",
     "href": "index.html#intérêts",
-    "title": "Amivi Germaine Édith Aboflan",
+    "title": "Edith Aboflan",
     "section": "Intérêts",
     "text": "Intérêts\n\nScience des données\nProgrammation R\nVisualisation"
   },
   {
     "objectID": "index.html#liens",
     "href": "index.html#liens",
-    "title": "Amivi Germaine Édith Aboflan",
+    "title": "Edith Aboflan",
     "section": "Liens",
     "text": "Liens\n\nGitHub: https://github.com/amiviedithaboflan\nSite publié: https://identifiant.github.io/nom-du-depot/\nPortfolio public ou trace publique, si autorisé:"
   }

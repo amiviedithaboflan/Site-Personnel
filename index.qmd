@@ -1,6 +1,24 @@
 ---
-title: "Amivi Germaine Édith Aboflan"
-embed-resources: true
+title: "Edith Aboflan"
+subtitle: "Étudiante en statistique et science des données — Université Laval"
+image: images/photo.jpg
+about:
+  template: trestles
+  image-shape: round
+  image-width: 14em
+  links:
+    - icon: github
+      text: GitHub
+      href: https://github.com/amiviedithaboflan
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/amivi-germaine-edith-aboflan-940b3932a?utm_source=share_via&utm_content=profile&utm_medium=member_ios
+    - icon: file-earmark-text
+      text: Mes réalisations
+      href: realisations.qmd
+---
+
+Bienvenue sur mon site personnel...
 ---
 
 ## Présentation

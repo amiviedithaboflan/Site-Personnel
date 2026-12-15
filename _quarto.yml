@@ -7,19 +7,32 @@ lang: fr
 website:
   title: "Edith Aboflan"
   navbar:
+    pinned: true
     left:
-      - text: "Accueil"
-        href: index.qmd
-      - text: "Parcours"
-        href: parcours.qmd
-      - text: "Réalisations"
-        href: realisations.qmd
-      - text: "IA"
-        href: declaration-ia.qmd
+      - href: index.qmd
+        text: Accueil
+      - href: parcours.qmd
+        text: Parcours
+      - href: realisations.qmd
+        text: Réalisations
+      - href: declaration-ia.qmd
+        text: Déclaration IA
+    right:
+      - icon: github
+        href: https://github.com/amiviedithaboflan
+      - icon: linkedin
+        href: https://www.linkedin.com/in/TON-PROFIL/
+      - icon: envelope
+        href: mailto:ton.email@exemple.com
+  page-footer:
+    center: "© 2026 Edith Aboflan — Site réalisé avec Quarto"
 
 format:
   html:
-    theme: cosmo
+    theme:
+      light: cosmo
+      dark: slate
     css: styles.css
     toc: true
-    embed-resources: true
+    smooth-scroll: true
+    link-external-newwindow: true
