@@ -1,6 +1,6 @@
 ---
 title: "Edith Aboflan"
-subtitle: "Étudiante en statistique et science des données — Université Laval"
+subtitle: "Étudiante en statistique et science des données - Université Laval"
 image: images/photo.jpg
 about:
   template: trestles
@@ -18,7 +18,7 @@ about:
       href: realisations.qmd
 ---
 
-Bienvenue sur mon site personnel...
+Bienvenue sur mon site personnel
 ---
 
 ## Présentation

@@ -13,7 +13,7 @@ website:
         text: Accueil
       - href: parcours.qmd
         text: Parcours
-      - href: realisations.qmd
+      - href: realisations.html
         text: Réalisations
       - href: declaration-ia.qmd
         text: Déclaration IA
@@ -23,9 +23,9 @@ website:
       - icon: linkedin
         href: https://www.linkedin.com/in/TON-PROFIL/
       - icon: envelope
-        href: mailto:ton.email@exemple.com
+        href: mailto:aboflanedith6@gmail.com
   page-footer:
-    center: "© 2026 Edith Aboflan — Site réalisé avec Quarto"
+    center: "© 2026 Edith Aboflan - Site réalisé avec Quarto"
 
 format:
   html:
