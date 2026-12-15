@@ -13,15 +13,16 @@ website:
         text: Accueil
       - href: parcours.qmd
         text: Parcours
-      - href: realisations.html
-        text: Réalisations
+      - icon: file-earmark-text
+        text: Mes réalisations
+        href: https://amiviedithaboflan.github.io/Site-Personnel/realisations.html
       - href: declaration-ia.qmd
         text: Déclaration IA
     right:
       - icon: github
         href: https://github.com/amiviedithaboflan
       - icon: linkedin
-        href: https://www.linkedin.com/in/TON-PROFIL/
+        href: https://www.linkedin.com/in/amivi-germaine-edith-aboflan-940b3932a?utm_source=share_via&utm_content=profile&utm_medium=member_ios
       - icon: envelope
         href: mailto:aboflanedith6@gmail.com
   page-footer:
