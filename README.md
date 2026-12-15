@@ -6,7 +6,7 @@ Site personnel réalisé avec Quarto dans le cadre du cours **STT-4230** (Univer
 
 * **Site publié :** <https://amiviedithaboflan.github.io/Site-Personnel/>
 * **Dépôt source :** <https://github.com/amiviedithaboflan/Site-Personnel>
-* **Commit à évaluer :** `[]`
+* **Commit à évaluer :** `[ed3c55d]`
 
 ## Emplacements des deux réalisations
 
