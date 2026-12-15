@@ -1,33 +1,37 @@
 ---
-title: "Parcours et compétences"
-embed-resources: true
+title: "Parcours"
 ---
 
-## Parcours
-
-Décrire brièvement le parcours ou les intérêts professionnels.
+Étudiante au baccalauréat en statistique et science des données à l'Université Laval, je combine une formation quantitative avec une expérience concrète en analyse de données dans le secteur public et en enseignement universitaire. Je m'intéresse particulièrement à l'analyse statistique appliquée, à la visualisation de données et au développement d'outils reproductibles.
 
 ## Compétences
 
-- R et tidyverse
-- Quarto
-- Git et GitHub
-- Visualisation de données
+[R & tidyverse]{.badge-outil} [Quarto]{.badge-outil} [Visualisation de données]{.badge-outil} [Git & GitHub]{.badge-outil} [Python]{.badge-outil} [SQL]{.badge-outil} [Power BI]{.badge-outil} [Excel]{.badge-outil} [Suite Microsoft Office]{.badge-outil}
 
-## Expériences ou formations
+## Formation
 
-- Analyste de données - Ministère de la culture, du patrimoine, des communications et de la langue française (Gouvernement du Québec)
+::: project-card
+### Baccalauréat en statistique et science des données
 
-- Auxiliaire d'enseignement - Faculté des sciences et génie, Département de mathématiques et statistiques
+**Université Laval** - Faculté des sciences et de génie *(en cours)*
 
-- Agente de soutien à la clientèle - Ministère de l'enseignement supérieur (Gouvernement du Québec)
+Formation axée sur la modélisation statistique, la programmation scientifique, la gestion de bases de données et la communication de résultats analytiques.
+:::
 
-- Secrétaire de bureau de vote - Ville de québec
+## Expériences professionnelles
 
-- Auxiliaire d'enseignement - Faculté des sciences et génie, École d'actuariat
+::: project-card
+### Analyse de données et enseignement
 
-- Associée aux ventes - L'Équipeur
+- **Analyste de données (en cours)** - Ministère de la Culture, du Patrimoine, des Communications et de la Langue française *(Gouvernement du Québec)*
+- **Auxiliaire d'enseignement** - Faculté des sciences et de génie, Département de mathématiques et de statistique *(Université Laval)*
+- **Auxiliaire d'enseignement** **(Surveillance)** - Faculté des sciences et de génie, École d'actuariat *(Université Laval)*
+:::
 
-- Associée aux ventes - H&M
+::: project-card
+### Service public et service à la clientèle
 
-- Associée aux ventes - Bath & Body Works
+- **Agente de soutien à la clientèle** - Ministère de l'Enseignement supérieur *(Gouvernement du Québec)*
+- **Secrétaire de bureau de vote** - Ville de Québec
+- **Associée aux ventes** - L'Équipeur, H&M et Bath & Body Works
+:::

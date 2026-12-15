@@ -1,18 +1,13 @@
 ---
 title: "Déclaration IA"
-embed-resources: true
 ---
 
-Indiquer ici les usages significatifs de l’IA générative qui ont influencé le texte, la structure, le code ou le design du site.
+Dans le cadre de la réalisation de ce site personnel pour le cours STT-4230, l'IA générative a été utilisée comme outil d'assistance pour le design, le débogage Quarto/GitHub Pages 
 
-Pour chaque usage significatif:
+## Usage  : Design, configuration Quarto et débogage GitHub Pages
 
-- outil utilisé;
-- tâche demandée;
-- éléments conservés;
-- vérifications effectuées;
-- modifications apportées.
-
-Si aucun usage significatif n’a influencé le site, écrire:
-
-> Aucun usage significatif de l’IA générative n’a influencé le site remis.
+* **Outil utilisé :** Google Gemini
+* **Tâche demandée :** Diagnostiquer des problèmes de mise à jour sur GitHub Pages, moderniser l'apparence du gabarit Quarto (`_quarto.yml`, `styles.css`, `index.qmd`) et ajouter un mode sombre ainsi que des éléments visuels.
+* **Éléments conservés :** Configuration des thèmes `cosmo` (clair) et `slate` (sombre) dans `_quarto.yml`, structure de la page d'accueil avec le gabarit `trestles`, classes CSS `.project-card` et `.badge-outil`, et commandes de déploiement (`quarto render`, `quarto preview`, `git push`).
+* **Vérifications effectuées :** Prévisualisation locale avec `quarto preview`, vérification du rendu en mode clair et en mode sombre, contrôle des workflows dans l'onglet *Actions* de GitHub et test des liens en ligne après déploiement.
+* **Modifications apportées :** Correction du chargement de `styles.css` (déplacé sous `css:` au lieu de `theme:`), ajustement des couleurs des badges en mode sombre (`body.quarto-dark`) pour corriger un manque de contraste, et intégration de ma photo et de mes liens personnels.

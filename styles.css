@@ -1,46 +1,86 @@
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
 
-body {
-  font-family: 'Poppins', sans-serif;
-  line-height: 1.7;
+:root {
+  --accent: #1e3a5f;
+  --accent-soft: rgba(30, 58, 95, 0.1);
 }
 
-/* Barre de navigation plus propre */
+body {
+  font-family: 'Poppins', sans-serif;
+  line-height: 1.75;
+}
+
+/* Barre de navigation épurée */
 .navbar {
   backdrop-filter: blur(10px);
   border-bottom: 1px solid rgba(128, 128, 128, 0.15);
 }
 
-/* Titres avec léger accent */
-h1, h2, h3 {
+/* Titres de section avec petit filet discret */
+h2 {
   font-weight: 600;
-  letter-spacing: -0.02em;
+  margin-top: 2rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 2px solid var(--accent-soft);
 }
 
-/* Cartes pour les réalisations et le parcours */
+/* Photo de profil avec léger contour */
+.about-image {
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+  border: 3px solid var(--bs-body-bg);
+}
+
+/* Boutons sous le profil */
+.about-link {
+  border-radius: 999px !important;
+  padding: 0.35rem 0.9rem !important;
+  transition: all 0.2s ease;
+}
+
+.about-link:hover {
+  transform: translateY(-2px);
+}
+
+/* Cartes pour les réalisations */
 .project-card {
-  border: 1px solid rgba(128, 128, 128, 0.2);
-  border-radius: 14px;
-  padding: 1.5rem;
-  margin-bottom: 1.5rem;
+  border: 1px solid rgba(128, 128, 128, 0.18);
+  border-left: 4px solid var(--accent);
+  border-radius: 12px;
+  padding: 1.6rem 1.8rem;
+  margin-bottom: 1.8rem;
   background-color: var(--bs-body-bg);
-  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.05);
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.04);
   transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
 .project-card:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.1);
+  transform: translateY(-3px);
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.09);
 }
 
-/* Badges pour les outils (R, Quarto, Git, etc.) */
+.project-card h3 {
+  margin-top: 0;
+  font-weight: 600;
+}
+
+/* Badges pour les outils et intérêts */
 .badge-outil {
   display: inline-block;
-  padding: 0.25rem 0.7rem;
-  margin: 0.15rem 0.25rem 0.15rem 0;
+  padding: 0.25rem 0.75rem;
+  margin: 0.2rem 0.3rem 0.6rem 0;
   font-size: 0.82rem;
   font-weight: 500;
   border-radius: 999px;
-  background-color: rgba(39, 128, 227, 0.12);
-  color: #2780e3;
+  background-color: var(--accent-soft);
+  color: var(--accent);
+}
+/* Adaptation automatique pour le mode sombre */
+body.quarto-dark {
+  --accent: #7cb3f5;
+  --accent-soft: rgba(124, 179, 245, 0.18);
+}
+
+body.quarto-dark p,
+body.quarto-dark li {
+  color: #e2e8f0;
 }

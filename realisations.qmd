@@ -1,46 +1,39 @@
 ---
 title: "Réalisations"
-embed-resources: true
 ---
 
-## Réalisation 1: Programmation orientée objet en R
+## Réalisation 1 : Programmation orientée objet en R
 
-Contexte: Dans le cadre des exercices du portfolio en STT-4230, l'objectif était de concevoir une classe d'objet S3 personnalisée en R avec ses propres méthodes génériques, ainsi que d'explorer la structure interne d'un objet S4.
+::: {.project-card}
+[R]{.badge-outil} [S3 / S4]{.badge-outil} [Matrix]{.badge-outil} [Git & GitHub]{.badge-outil}
 
-Production: Développement d'une fonction vectorielle compte_impair_vectoriel() retournant un objet de classe "compte_impair", accompagnée de ses méthodes print.compte_impair() (affichage adapté au singulier, au pluriel, à zéro et aux valeurs manquantes, avec transmission de l'argument ...) et summary.compte_impair() (retour d'un vecteur nommé sans classe). Le script inclut également la création et l'inspection d'une matrice creuse S4 à l'aide du package Matrix
+* **Contexte :** Dans le cadre des exercices du portfolio en STT-4230, l'objectif était de concevoir une classe d'objet S3 personnalisée en R avec ses propres méthodes génériques, ainsi que d'explorer la structure interne d'un objet S4.
+* **Production :** Développement d'une fonction vectorielle `compte_impair_vectoriel()` retournant un objet de classe `"compte_impair"`, accompagnée de ses méthodes `print.compte_impair()` (affichage adapté au singulier, au pluriel, à zéro et aux valeurs manquantes, avec transmission de l'argument `...`) et `summary.compte_impair()` (retour d'un vecteur nommé sans classe). Le script inclut également la création et l'inspection d'une matrice creuse S4 à l'aide du package `Matrix`.
+* **Outils :** R, RStudio, système orienté objet S3/S4, package `Matrix`, Git et GitHub.
+* **Validation ou vérification :** Vérification manuelle des quatre cas d'affichage (présence de `NA` avec `na.rm = FALSE`, aucun impair, un seul impair, plusieurs impairs incluant un entier négatif comme `-5` et un nombre décimal comme `5.5`), test du passage d'arguments supplémentaires (`print(resultat, sep = " * ")`), et inspection des attributs S4 avec `str()` et `slotNames()`.
+* **Ce que cette réalisation démontre :** Maîtrise de la programmation orientée objet en R (définition de classes S3, dispatch des méthodes génériques `print` et `summary`, utilisation de `invisible()` et `unclass()`), gestion propre des cas limites et compréhension de la différence entre les systèmes S3 et S4.
+* **Limite ou amélioration possible :** La fonction ne valide pas encore le type de l'entrée `x` (un vecteur de chaînes de caractères provoquerait une erreur brute). Ajouter une vérification d'arguments (`is.numeric(x)`) et regrouper les tests dans une suite automatisée (`testthat`) rendrait la classe plus robuste.
+* **Trace source dans le portfolio :** [Semaine 11 — Portfolio STT-4230](https://github.com/STT-4230-6230/portfolio-stt4230-aeabo/tree/main/semaines/semaine-11)
+* **Lien public :** Dépôt privé du cours (non public).
+:::
 
-Outils: R, RStudio, système orienté objet S3/S4, package Matrix, Git et GitHub.
+## Réalisation 2 : Projet de fin de session
 
-Validation ou vérification: Vérification manuelle des quatre cas d'affichage (présence de NA avec na.rm = FALSE, aucun impair, un seul impair, plusieurs impairs incluant un entier négatif comme -5 et un nombre décimal comme 5.5), test du passage d'arguments supplémentaires (print(resultat, sep = " \* ")), et inspection des attributs S4 avec str() et slotNames()
+::: {.project-card}
+[R]{.badge-outil} [tidyverse]{.badge-outil} [ggplot2 / plotly]{.badge-outil} [Quarto]{.badge-outil} [testthat]{.badge-outil} [SCSS]{.badge-outil}
 
-Ce que cette réalisation démontre: Maîtrise de la programmation orientée objet en R (définition de classes S3, dispatch des méthodes génériques print et summary, utilisation de invisible() et unclass()), gestion propre des cas limites et compréhension de la différence entre les systèmes S3 et S4.
-
-Limite ou amélioration possible: la fonction ne valide pas encore le type de l'entrée x (un vecteur de chaînes de caractères provoquerait une erreur brute). Ajouter une vérification d'arguments (is.numeric(x)) et regrouper les tests dans une suite automatisée (testthat) rendrait la classe plus robuste.
-
-Trace source dans le portfolio: <https://github.com/STT-4230-6230/portfolio-stt4230-aeabo/tree/main/semaines/semaine-11>
-
-Lien public, seulement si autorisé:
-
-## Réalisation 2: Projet de fin de session
-
-Contexte: Projet d'équipe réalisé en STT-4230 visant à analyser la relation entre l'utilisation des outils d'intelligence artificielle, la dépendance à l'IA et la performance académique (moyenne générale) à partir d'un jeu de données représentant une université en Colombie.
-
-Production: un rapport statistique reproductible généré en HTML et en PDF , une présentation annotée personnalisée avec feuille de style et un ensemble de scripts R distincts pour chaque étape du projet. L'analyse couvre l'exploration visuelle interactive, un test *t* de Welch, une ANOVA à deux facteurs ainsi qu'une régression linéaire multipleavec intervalles de prédiction.
-
-Outils: R (tidyverse, ggplot2, plotly, testthat), Quarto (HTML et PDF), SCSS, Git et GitHub.
-
-Validation ou vérification: Exécution de tests unitaires automatisés testthat pour vérifier l'intégrité du pipeline de données et des calculs, validation des postulats des modèles statistiques, et vérification de la cohérence des résultats entre le rapport écrit et la présentation.
-
-Ce que cette réalisation démontre: Capacité à mener un projet complet de science des données de manière reproductible et collaborative (gestion de versions avec Git, résolution de conflits de fusion), tout en intégrant des analyses statistiques et des visualisations interactives.
-
-Limite ou amélioration possible: L'échantillon se limite à 357 étudiants issus d'une seule université (Université de Manizales) et repose sur des réponses autodéclarées, ce qui restreint la généralisation des résultats. De plus, le modèle de régression linéaire n'explique qu'environ 24,5 % de la variance de la moyenne générale ; l'ajout d'autres variables explicatives ou l'exploration de modèles non linéaires permettrait d'affiner l'analyse.
-
-Trace source dans le projet ou le module: rapport.qmd, presentation.qmd, Analyse_statistique.R, Visualisations.R, graphique_interactif.R et tests/test-projet.R dans le dépôt projet-stt4230-6230-a2026-equipe-02.
-
-Lien public : Dépôt privé avec accès réservé à l'équipe et à l'enseignant
+* **Contexte :** Projet d'équipe réalisé en STT-4230 visant à analyser la relation entre l'utilisation des outils d'intelligence artificielle, la dépendance à l'IA et la performance académique (moyenne générale) à partir d'un jeu de données représentant une université en Colombie.
+* **Production :** Un rapport statistique reproductible généré en HTML et en PDF, une présentation annotée personnalisée avec feuille de style et un ensemble de scripts R distincts pour chaque étape du projet. L'analyse couvre l'exploration visuelle interactive, un test *t* de Welch, une ANOVA à deux facteurs ainsi qu'une régression linéaire multiple avec intervalles de prédiction.
+* **Outils :** R (`tidyverse`, `ggplot2`, `plotly`, `testthat`), Quarto (HTML et PDF), SCSS, Git et GitHub.
+* **Validation ou vérification :** Exécution de tests unitaires automatisés (`testthat`) pour vérifier l'intégrité du pipeline de données et des calculs, validation des postulats des modèles statistiques, et vérification de la cohérence des résultats entre le rapport écrit et la présentation.
+* **Ce que cette réalisation démontre :** Capacité à mener un projet complet de science des données de manière reproductible et collaborative (gestion de versions avec Git, résolution de conflits de fusion), tout en intégrant des analyses statistiques et des visualisations interactives.
+* **Limite ou amélioration possible :** L'échantillon se limite à 357 étudiants issus d'une seule université (Université de Manizales) et repose sur des réponses autodéclarées, ce qui restreint la généralisation des résultats. De plus, le modèle de régression linéaire n'explique qu'environ 24,5 % de la variance de la moyenne générale ; l'ajout d'autres variables explicatives ou l'exploration de modèles non linéaires permettrait d'affiner l'analyse.
+* **Trace source dans le projet :** `rapport.qmd`, `presentation.qmd`, `Analyse_statistique.R`, `Visualisations.R`, `graphique_interactif.R` et `tests/test-projet.R` dans le dépôt `projet-stt4230-6230-a2026-equipe-02`.
+* **Lien public :** Dépôt privé avec accès réservé à l'équipe et à l'enseignant.
+:::
 
 ## Justification technique courte
 
-Expliquer un choix technique important: structure du dépôt, validation, dépendances, rendu Quarto, visualisation, fonction, test ou publication GitHub Pages.
-
-Le site personnel est configuré avec Quarto pour générer directement les fichiers compilés dans le dossier docs/ à la racine du dépôt, qui sert ensuite de source de déploiement sur GitHub Pages. Ce choix élimine toute manipulation manuelle de fichiers HTML et assure une mise à jour reproductible du site à chaque quarto render suivi d'un git push, tout en gardant les fichiers sources .qmd séparés du contenu publié.
+::: {.callout-tip title="Choix d'architecture : rendu Quarto dans docs/ et GitHub Pages"}
+Le site personnel est configuré avec Quarto pour générer directement les fichiers compilés dans le dossier `docs/` à la racine du dépôt, qui sert ensuite de source de déploiement sur GitHub Pages. Ce choix réduit les manipulations manuelles de fichiers HTML et assure une mise à jour reproductible du site à chaque `quarto render` suivi d'un `git push`, tout en gardant les fichiers sources `.qmd` séparés du contenu publié.
+:::
