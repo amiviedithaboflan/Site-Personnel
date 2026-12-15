@@ -2,7 +2,7 @@
 title: "Déclaration IA"
 ---
 
-Dans le cadre de la réalisation de ce site personnel pour le cours STT-4230, l'IA générative a été utilisée comme outil d'assistance pour le design, le débogage Quarto/GitHub Pages 
+Dans le cadre de la réalisation de ce site personnel pour le cours STT-4230, l'IA générative a été utilisée comme outil d'assistance pour le design, le débogage Quarto/GitHub Pages .
 
 ## Usage  : Design, configuration Quarto et débogage GitHub Pages
 

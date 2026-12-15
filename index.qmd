@@ -26,5 +26,5 @@ Passionnée par les sciences, et plus particulièrement les mathématiques, j'é
 
 ## Liens
 
-**GitHub :** <https://github.com/amiviedithaboflan/Site-Personnel>
-**Code source du site :**<https://amiviedithaboflan.github.io/Site-Personnel/>
+- GitHub : <https://github.com/amiviedithaboflan/Site-Personnel>
+- Code source du site : <https://amiviedithaboflan.github.io/Site-Personnel/>
