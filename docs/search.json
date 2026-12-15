@@ -74,27 +74,20 @@
     "href": "index.html",
     "title": "Edith Aboflan",
     "section": "",
-    "text": "Passionnée par les sciences et plus précisement les mathématiques, j’ai eu la chance de poursuivre mes études supérieures à l’Université Laval. Avant cela, j’ai fréquenté un lycée français où j’ai obtenu un baccalauréat avec mention avec spécialités mathématiques , physique-chimie et sciences de la vie et de la terre. Ce parcours m’a permis d’acquérir des compétences informatiques plus avancées notamment en programmation avec les langages R, C++, SQL, Python, HTML, etc. J’ai également de bonnes connaissances en bases de données."
+    "text": "Passionnée par les sciences, et plus particulièrement les mathématiques, j’étudie en statistique et science des données à l’Université Laval. Auparavant, j’ai obtenu avec mention un baccalauréat français (spécialités mathématiques, physique-chimie et SVT). Mon parcours m’a permis de développer des compétences en programmation (R, Python, C++, SQL), en HTML et en bases de données. ## Intérêts\nScience des données Programmation R Visualisation Statistique appliquée Développement web"
   },
   {
     "objectID": "index.html#présentation",
     "href": "index.html#présentation",
     "title": "Edith Aboflan",
     "section": "",
-    "text": "Passionnée par les sciences et plus précisement les mathématiques, j’ai eu la chance de poursuivre mes études supérieures à l’Université Laval. Avant cela, j’ai fréquenté un lycée français où j’ai obtenu un baccalauréat avec mention avec spécialités mathématiques , physique-chimie et sciences de la vie et de la terre. Ce parcours m’a permis d’acquérir des compétences informatiques plus avancées notamment en programmation avec les langages R, C++, SQL, Python, HTML, etc. J’ai également de bonnes connaissances en bases de données."
-  },
-  {
-    "objectID": "index.html#intérêts",
-    "href": "index.html#intérêts",
-    "title": "Edith Aboflan",
-    "section": "Intérêts",
-    "text": "Intérêts\nScience des données Programmation R Visualisation Statistique appliquée Développement web"
+    "text": "Passionnée par les sciences, et plus particulièrement les mathématiques, j’étudie en statistique et science des données à l’Université Laval. Auparavant, j’ai obtenu avec mention un baccalauréat français (spécialités mathématiques, physique-chimie et SVT). Mon parcours m’a permis de développer des compétences en programmation (R, Python, C++, SQL), en HTML et en bases de données. ## Intérêts\nScience des données Programmation R Visualisation Statistique appliquée Développement web"
   },
   {
     "objectID": "index.html#liens",
     "href": "index.html#liens",
     "title": "Edith Aboflan",
     "section": "Liens",
-    "text": "Liens\n\nSite publié: https://github.com/amiviedithaboflan/Site-Personnel"
+    "text": "Liens\nGitHub : https://github.com/amiviedithaboflan/Site-Personnel Code source du site :https://amiviedithaboflan.github.io/Site-Personnel/"
   }
 ]
